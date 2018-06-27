@@ -2,7 +2,7 @@
 
 Credits to the article [Getting xDebug to Work](https://serversforhackers.com/c/getting-xdebug-working)
 
-Open the configuration dialog and add a new **Server**
+Open the configuration dialog and add a new **Server** mapping the folder **code** (if you are using the default value for the env variable CODE_FOLDER) to the **/var/www* folder in the server.
 
 ![image](https://user-images.githubusercontent.com/23129061/41975785-f0fef222-79d8-11e8-96e0-29e215819f27.png)
 
@@ -32,6 +32,9 @@ Open the Run/Debug Configurations dialog and add a new entry for **PHP Remote De
 
 ![image](https://user-images.githubusercontent.com/23129061/41976514-8da8a266-79da-11e8-8e0f-6b394d1d76ab.png)
 
+Open the section **Debug** int the **Preferences Dialog** and make the necessary changes to meet your needs
+
+![image](https://user-images.githubusercontent.com/23129061/41976862-435cffda-79db-11e8-8b87-7f8e959beac2.png)
 
 
 
