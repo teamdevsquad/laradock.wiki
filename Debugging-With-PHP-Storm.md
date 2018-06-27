@@ -6,7 +6,7 @@ Open the configuration dialog and add a new **Server**
 
 ![image](https://user-images.githubusercontent.com/23129061/41975785-f0fef222-79d8-11e8-96e0-29e215819f27.png)
 
-In case you are wondering why the **MUST BE** `devsquad-server`, here is the answer
+In case you are wondering why the name **MUST BE** `devsquad-server`, here is the answer
 
 ![image](https://user-images.githubusercontent.com/23129061/41975711-b1853926-79d8-11e8-95e6-097e5a31e168.png)
 
