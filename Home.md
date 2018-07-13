@@ -79,7 +79,7 @@ Change the line `Docker Blog` replacing by the name you want the **zsh** theme t
 Ex:
 
 ```bash
-> devsquad at Docker Blog in /var/www on git:master
+devsquad at Docker Blog in /var/www on git:master
 ```
 
 <a id="docker-developer-configuration"></a>
