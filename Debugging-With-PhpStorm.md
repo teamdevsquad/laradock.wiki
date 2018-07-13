@@ -1,8 +1,9 @@
 # Debugging With PHP Storm
 
-Credits to the article [Getting xDebug to Work](https://serversforhackers.com/c/getting-xdebug-working)
+> Credits to the article [Getting xDebug to Work](https://serversforhackers.com/c/getting-xdebug-working)
 
-Open the configuration dialog and add a new **Server** mapping the folder **code** (if you are using the default value for the env variable CODE_FOLDER) to the **/var/www* folder in the server.
+Open the configuration dialog and add a new **Server** mapping the folder **code** (if you are using the default value 
+for the env variable CODE_FOLDER) to the **/var/www* folder in the server.
 
 ![image](https://user-images.githubusercontent.com/23129061/41975785-f0fef222-79d8-11e8-96e0-29e215819f27.png)
 
