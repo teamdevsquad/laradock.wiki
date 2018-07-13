@@ -1,3 +1,16 @@
+- [Getting Started](Home#getting-started)
+  - [Docker Project Configuration](Home#docker-project-configuration)
+    - [docker-compose.yml file](Home#docker-compose.yml)
+    - [adminer.conf file](Home#adminer.conf)
+    - [default.conf file](Home#default.conf)
+    - [box-name file](Home#box-name)
+  - [Docker Developer Configuration](Home#docker-developer-configuration)
+    - [.env file](Home#.env)
+    - [.ssh folder](Home#.ssh)
+    - [.aliases file](Home#.aliases)
+    - [crontab file](Home#crontab)
+
+
 <a id="getting-started"></a>
 ## Getting Started
 
@@ -6,7 +19,7 @@
 Start by copying the `docker` folder and the `docker-compose.yml` file into your project.
 
 <a id="docker-project-configuration"></a>
-### Docker Project Configuration
+### Project Configuration
 
 Modify the following files:
 
@@ -70,7 +83,7 @@ devsquad at Docker Blog in /var/www on git:master
 ```
 
 <a id="docker-developer-configuration"></a>
-## Docker Developer Configuration
+## Developer Configuration
 
 Some of the configuration will vary according to the environment and are absolutely **optional**.
 
