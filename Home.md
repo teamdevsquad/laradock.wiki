@@ -14,7 +14,7 @@
 <a id="getting-started"></a>
 ## Getting Started
 
-> **NOTE:** Make sure your Docker Engine is `17.09.0+` to offer support to the **3.4 compose file format**.
+> Make sure your Docker Engine is `17.09.0+` to offer support to the **3.4 compose file format**.
 
 Start by copying the `docker` folder and the `docker-compose.yml` file into your project.
 
@@ -79,7 +79,7 @@ Change the line `Docker Blog` replacing by the name you want the **zsh** theme t
 Ex:
 
 ```bash
-devsquad at Docker Blog in /var/www on git:master
+> devsquad at Docker Blog in /var/www on git:master
 ```
 
 <a id="docker-developer-configuration"></a>
