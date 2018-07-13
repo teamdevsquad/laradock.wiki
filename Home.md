@@ -18,6 +18,11 @@
 
 Start by copying the `docker` folder and the `docker-compose.yml` file into your project.
 
+```bash
+cp -R docker /project/path
+cp docker-compose.yml /project/path/docker-compose.yml
+```
+
 <a id="docker-project-configuration"></a>
 ### Project Configuration
 
@@ -69,7 +74,7 @@ Change the line `server_name adminer.blog.vcap.me` replacing the word `blog` by 
 <a id="default.conf"></a>
 ### default.conf file
 
-Change the line `server_name blog.vcap.me;` replacing the word blog by the name of your project.
+Change the line `server_name blog.vcap.me;` replacing the word `blog` by the name of your project.
 
 <a id="box-name"></a>
 ### box-name file
