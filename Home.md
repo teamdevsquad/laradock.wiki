@@ -1,19 +1,8 @@
 ## Getting Started
 
+>> **NOTE:** Make sure your Docker Engine is `17.09.0+` to offer support to the **3.4 compose file format**.
+
 Start by copying the `docker` folder and the `docker-compose.yml` file into your project.
-
-The `.env-example` file indicates the available variables that you can use to modify some of 
-the default values used to create the containers.
-
-These are the default configuration values:
-
-```bash
-HTTP_PORT=80
-HTTPS_PORT=443
-POSTGRES_PORT=5433
-XDEBUG_PORT=9000
-YOUR_IP_ADDRESS=172.16.0.100
-```
 
 ### Docker Project Configuration
 
@@ -72,4 +61,21 @@ Ex:
 
 ```bash
 devsquad at Docker Blog in /var/www on git:master
+```
+
+### Docker Developer Configuration
+
+Some of the configuration will vary according to the environment. Probably the most 
+
+The `.env-example` file indicates the available variables that you can use to modify some of 
+the default values used to create the containers.
+
+These are the default configuration values:
+
+```bash
+HTTP_PORT=80
+HTTPS_PORT=443
+POSTGRES_PORT=5433
+XDEBUG_PORT=9000
+YOUR_IP_ADDRESS=172.16.0.100
 ```
