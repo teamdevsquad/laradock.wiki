@@ -110,6 +110,9 @@ XDEBUG_PORT=9000
 YOUR_IP_ADDRESS=172.16.0.100
 ```
 
+> Consider creating a `IP Alias` for your network interface. This way, you **won't** need to change you configuration 
+on different networks (ie. when working from home). For mac users `sudo ifconfig en0 alias 172.16.0.100 255.255.255.0`
+
 <a id=".ssh"></a>
 ### .ssh folder
 
