@@ -1,1 +1,11 @@
-- Getting Started
+- [Getting Started](Home#getting-started)
+  - [Docker Project Configuration](Home#docker-project-configuration)
+    - [docker-compose.yml file](Home#docker-compose.yml)
+    - [adminer.conf file](Home#adminer.conf)
+    - [default.conf file](Home#default.conf)
+    - [box-name file](Home#box-name)
+  - [Docker Developer Configuration](Home#docker-developer-configuration)
+    - [.env file](Home#.env)
+    - [.ssh folder](Home#.ssh)
+    - [.aliases file](Home#.aliases)
+    - [crontab file](Home#crontab)

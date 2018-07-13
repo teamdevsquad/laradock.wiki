@@ -1,9 +1,11 @@
+<a id="getting-started"></a>
 ## Getting Started
 
 > **NOTE:** Make sure your Docker Engine is `17.09.0+` to offer support to the **3.4 compose file format**.
 
 Start by copying the `docker` folder and the `docker-compose.yml` file into your project.
 
+<a id="docker-project-configuration"></a>
 ### Docker Project Configuration
 
 Modify the following files:
@@ -12,8 +14,9 @@ Modify the following files:
  * `./docker/config/nginx/sites/adminer.conf`
  * `./docker/config/nginx/sites/default.conf`
  * `./docker/config/workspace/box-name`
-   
-#### docker-compose.yml
+
+<a id="docker-compose.yml"></a>
+#### docker-compose.yml file
 
 For most of the projects, all the modification in the `docker-compose.yml` file will occur in this section:
 
@@ -45,15 +48,18 @@ x-variables:
 
 Replacing the word `blog` by the name of your project.
 
-### adminer.conf
+<a id="adminer.conf"></a>
+### adminer.conf file
 
 Change the line `server_name adminer.blog.vcap.me` replacing the word `blog` by the name of your project.
 
-### default.conf
+<a id="default.conf"></a>
+### default.conf file
 
 Change the line `server_name blog.vcap.me;` replacing the word blog by the name of your project.
 
-### box-name
+<a id="box-name"></a>
+### box-name file
 
 Change the line `Docker Blog` replacing by the name you want the **zsh** theme to refer to the workspace machine name.
 
@@ -63,12 +69,23 @@ Ex:
 devsquad at Docker Blog in /var/www on git:master
 ```
 
-### Docker Developer Configuration
+<a id="docker-developer-configuration"></a>
+## Docker Developer Configuration
 
-Some of the configuration will vary according to the environment. Probably the most 
+Some of the configuration will vary according to the environment and are absolutely **optional**.
 
-The `.env-example` file indicates the available variables that you can use to modify some of 
-the default values used to create the containers.
+Modification will target following folders/files:
+
+* `./.env`
+* `./docker/data/.ssh`
+* `./docker/config/workspace/.aliases`
+* `./docker/config/workspace/crontab`
+
+<a id=".env"></a>
+### .env file
+
+The `.env` file indicates the environment variables that you can use to modify some of 
+the default values used to create the containers. See the `.env.example`.
 
 These are the default configuration values:
 
@@ -79,3 +96,19 @@ POSTGRES_PORT=5433
 XDEBUG_PORT=9000
 YOUR_IP_ADDRESS=172.16.0.100
 ```
+
+<a id=".ssh"></a>
+### .ssh folder
+
+Place your own .ssh configuration into this folder (ie. `config`, `id_rsa`, and `id_rsa.pub`).
+
+<a id=".aliases"></a>
+### .aliases file
+
+This file will create useful aliases to be used once logged into the container. See `.aliases.example` for
+an example configuration.
+
+<a id="crontab"></a>
+### crontab file
+
+This file can be used to setup cron jobs (ie. `php /var/www/artisan schedule:run`). 
