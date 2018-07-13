@@ -14,7 +14,8 @@
 <a id="getting-started"></a>
 ## Getting Started
 
-> :boom: Make sure your Docker Engine is `17.09.0+` to offer support to the **3.4 compose file format**.
+>:boom: 
+> Make sure your Docker Engine is `17.09.0+` to offer support to the **3.4 compose file format**.
 
 Start by copying the `docker` folder and the `docker-compose.yml` file into your project.
 
