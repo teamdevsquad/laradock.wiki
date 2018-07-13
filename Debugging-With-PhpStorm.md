@@ -1,4 +1,3 @@
-# Debugging With PHP Storm
 
 > Credits to the article [Getting xDebug to Work](https://serversforhackers.com/c/getting-xdebug-working)
 
