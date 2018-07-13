@@ -42,6 +42,11 @@ x-variables:
   - &default-domain blog.vcap.me
   - &adminer-domain adminer.blog.vcap.me
 
+  # Database
+  - &db-name blog
+  - &db-username blog
+  - &db-password secret
+
   # Versions
   - &php-version PHP_VERSION=7.2
   - &node-version NODE_VERSION=9.11.2
@@ -49,17 +54,22 @@ x-variables:
   - &chrome-driver-version CHROME_DRIVER_VERSION=2.32
 ```
 
-Simply replace the name **blog** used in this example to your project name and choose the appropriate versions.
+Replacing the word `blog` by the name of your project.
 
 ### adminer.conf
 
-Change only the `server_name adminer.blog.vcap.me` replacing the word `blog` by the name of your project.
+Change the line `server_name adminer.blog.vcap.me` replacing the word `blog` by the name of your project.
 
 ### default.conf
 
-Change only the line `server_name blog.vcap.me;` replacing the word blog by the name of your project.
+Change the line `server_name blog.vcap.me;` replacing the word blog by the name of your project.
 
 ### box-name
 
-This is the name used by the **zsh** theme to refer to the workspace machine name.
+Change the line `Docker Blog` replacing by the name you want the **zsh** theme to refer to the workspace machine name.
 
+Ex:
+
+```bash
+devsquad at Docker Blog in /var/www on git:master
+```
