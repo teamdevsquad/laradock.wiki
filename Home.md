@@ -13,6 +13,12 @@
 >**3.4 compose file format**.
 > 
 
+```bash
+curl -fsSL https://raw.githubusercontent.com/teamdevsquad/laradock/master/install.sh -o ./install.sh \
+  && bash ./install.sh \
+  && rm ./install.sh
+```
+
 Start by copying the `docker` folder and the `docker-compose.yml` file into your project.
 
 ```bash
